@@ -1,0 +1,68 @@
+.catalog-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  background: #121212;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.filters {
+  flex: 1;
+  background: rgba(20,20,20,0.8);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.filters input, .filters select, .filters button {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: none;
+}
+
+.book-grid {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 1.5rem;
+}
+
+.book-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.actions .btn {
+  background: #00bfff;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.actions .btn:hover {
+  background: #8a2be2;
+}
